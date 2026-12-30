@@ -50,13 +50,6 @@ Validation covers:
 - Role is retained as input metadata.
 - No real customer accounts are accessed.
 
-## Limitations
-
-- No production integration.
-- No actual account modifications.
-- No real human approval workflow.
-- No external LLM integration.
-
 ## Execution
 
 Install dependencies:
